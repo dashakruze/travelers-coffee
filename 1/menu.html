@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Меню кофейни</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <img src="logo.jpg" alt="Логотип" class="logo">
+            <a href="index.html" class="menu-btn">Главная</a>
+        </header>
+        <main>
+            <section>
+                <h1>Меню кофейни Travel's coffee</h1>
+                <div class="filter-buttons">
+                    <a href="#all" class="btn btn-outline-primary">Все</a>
+                    <a href="#coffee" class="btn btn-outline-primary">Горячие/Холодные</a>
+                    <a href="#desserts" class="btn btn-outline-primary">Десерты</a>
+                </div>
+            </section>
+            <nav class="menu-nav">
+                <a href="#coffee">Кофе</a>
+                <a href="#tea">Чай</a>
+                <a href="#desserts">Десерты</a>
+            </nav>
+            <section class="hit" id="all">
+                <h2>Хит недели</h2>
+                <div class="hit-content">
+                    <img src="ginger-latte.jpg" alt="Имбирный латте">
+                    <div class="hit-text">
+                        <h3>Имбирный латте</h3>
+                        <p>Согревающий напиток с нотками имбиря и корицы</p>
+                        <span class="price">Цена: 1990 тенге</span>
+                    </div>
+                </div>
+            </section>
+            <section id="coffee">
+                <h2>Кофе</h2>
+                <div class="drinks-row">
+                <article class="card new">
+                    <div class="image-wrapper">
+                    <img src="ginger-latte.jpg" alt="Имбирный латте" class="card-img-top">
+                    <span class="new-label">Новинка</span>
+                    </div>
+                        <h3>Имбирный латте</h3>
+                        <p>Согревающий напиток с нотками имбиря и корицы</p>
+                        <h4>Состав:</h4>
+                        <ul>
+                            <li>Эспрессо</li>
+                            <li>Корица</li>
+                            <li>Молоко</li>
+                            <li>Имбирь</li>
+                        </ul>
+                    <span class="price">Цена: 1990 тенге</span>
+                    <a href="#order" class="btn">Заказать</a>
+                </article>
+                <article class="card">
+                    <img src="macchiato.jpg" alt="Карамельный маккиато" class="card-img-top">
+                        <h3>Карамельный маккиато</h3>
+                        <p>Сладкий и ароматный напиток с сиропом</p>
+                        <h4>Состав:</h4>
+                        <ul>
+                            <li>Эспрессо</li>
+                            <li>Карамельный сироп</li>
+                            <li>Молоко</li>
+                        </ul>
+                    <span class="price">Цена: 1990 тенге</span>
+                    <a href="#order" class="btn">Заказать</a>
+                </article>
+                <article class="card">
+                    <img src="ice-latte.jpg" alt="Айс-латте" class="card-img-top">
+                        <h3>Айс-латте</h3>
+                        <p>Освежающий холодный напиток с молоком и льдом</p>
+                        <h4>Состав:</h4>
+                        <ul>
+                            <li>Эспрессо</li>
+                            <li>Молоко</li>
+                            <li>Лед</li>
+                        </ul>
+                    <span class="price">Цена: 2050 тенге</span>
+                    <a href="#order" class="btn">Заказать</a>
+                </article>
+                <article class="card">
+                    <img src="bambl-coffee.jpg" alt="Бамбл кофе" class="card-img-top">
+                        <h3>Бамбл-кофе</h3>
+                        <p>Яркое сочетание экспрессо и апельсинового сока</p>
+                        <h4>Состав:</h4>
+                        <ul>
+                            <li>Эспрессо</li>
+                            <li>Апельсиновый сок</li>
+                            <li>Карамельный сироп</li>
+                            <li>Лед</li>
+                        </ul>
+                    <span class="price">Цена: 2150 тенге</span>
+                    <a href="#order" class="btn">Заказать</a>
+                </article>
+                </div>
+            </section>
+            <section id="tea">
+                <h2>Чай</h2>
+                <div class="drinks-row">
+                <article class="card">
+                    <img src="tea.jpg" alt="Облепиховый чай" class="card-img-top">
+                        <h3>Облепиховый чай</h3>
+                        <p>Согревающий чай с ароматом облепихи</p>
+                        <h4>Состав:</h4>
+                        <ul>
+                            <li>Облепиха</li>
+                            <li>Вода</li>
+                            <li>Мед</li>
+                            <li>Апельсин</li>
+                        </ul>
+                    <span class="price">Цена: 1500 тенге</span>
+                    <a href="#order" class="btn">Заказать</a>
+                </article>
+                <article class="card">
+                    <img src="ice-tea.jpg" alt="Айс-ти" class="card-img-top">
+                        <h3>Айс-ти</h3>
+                        <p>Освежающий холодный чай с ярким вкусом</p>
+                        <h4>Состав:</h4>
+                        <ul>
+                            <li>Черный чай</li>
+                            <li>Вода</li>
+                            <li>Лед</li>
+                            <li>Мята</li>
+                        </ul>
+                    <span class="price">Цена: 1700 тенге</span>
+                    <a href="#order" class="btn">Заказать</a>
+                </article>  
+                </div>
+            </section>
+            <section id="desserts">
+                <h2>Десерты</h2>
+                <div class="drinks-row">
+                <article class="card">
+                    <img src="cheesecake.jpg" alt="Чизкейк" class="card-img-top">
+                        <h3>Чизкейк</h3>
+                        <p>Классический десерт с нежной текстурой</p>
+                        <h4>Состав:</h4>
+                        <ul>
+                            <li>Сыр</li>
+                            <li>Песочное тесто</li>
+                            <li>Сливки</li>
+                            <li>Яйца</li>
+                        </ul>
+                    <span class="price">Цена: 2500 тенге</span>
+                    <a href="#order" class="btn">Заказать</a>
+                </article>
+                <article class="card sale">
+                    <div class="image-wrapper">
+                    <img src="brownie.jpg" alt="Брауни" class="card-img-top">
+                    <span class="new-label">Акция</span>
+                    </div>
+                        <h3>Брауни</h3>
+                        <p>Шоколадный десерт с насыщенным вкусом</p>
+                        <h4>Состав:</h4>
+                        <ul>
+                            <li>Шоколад</li>
+                            <li>Мука</li>
+                            <li>Яйца</li>
+                            <li>Сахар</li>
+                        </ul>
+                    <span class="price">Цена: 2200 тенге</span>
+                    <a href="#order" class="btn">Заказать</a>
+                </article>  
+                </div>
+            </section>  
+            <section class="price-table">
+                <h2>Объемы и стоимость напитков</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Напиток</th>
+                            <th>S (250 ml)</th>
+                            <th>M (350 ml)</th>
+                            <th>L (450 ml)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Имбирный латте</td>
+                            <td>1990 тенге</td>
+                            <td>2090 тенге</td>
+                            <td>2190 тенге</td>
+                        </tr>
+                        <tr>
+                            <td>Карамельный маккиато</td>
+                            <td>1990 тенге</td>
+                            <td>2090 тенге</td>
+                            <td>2190 тенге</td>
+                        </tr>
+                        <tr>
+                            <td>Айс-латте</td>
+                            <td>2050 тенге</td>
+                            <td>2250 тенге</td>
+                            <td>2450 тенге</td>
+                        </tr>
+                        <tr>
+                            <td>Бамбл-кофе</td>
+                            <td>2150 тенге</td>
+                            <td>2300 тенге</td>
+                            <td>2500 тенге</td>
+                        </tr>
+                        <tr>
+                            <td>Облепиховый чай</td>
+                            <td>1500 тенге</td>
+                            <td>1600 тенге</td>
+                            <td>1700 тенге</td>
+                        </tr>
+                        <tr>
+                            <td>Айс-ти</td>
+                            <td>1700 тенге</td>
+                            <td>1850 тенге</td>
+                            <td>2000 тенге</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p>Все цены указаны в тенге</p>
+            </section>  
+            <section id="order">
+                <h2>Предзаказ напитка</h2>
+                <form class="order-form">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" name="name" placeholder="Введите ваше имя" required>
+                    <label for="email">Email</label> 
+                    <input type="email" id="email" name="email" placeholder="Введите ваш  email" required>
+                    <label for="drink">Выберите напиток</label>
+                    <select id="drink" name="drink">
+                        <option>Имбирный латте</option>
+                        <option>Карамельный маккиато</option>
+                        <option>Айс-латте</option>
+                        <option>Бамбл-кофе</option>
+                        <option>Облепиховый чай</option>
+                        <option>Айс-ти</option>
+                        <option>Чизкейк</option>
+                        <option>Брауни</option>
+                    </select>
+                    <label for="comment">Комментарий к заказу</label>
+                    <textarea id="comment" name="comment" placeholder="Ваши пожелания"></textarea>
+                    <button type="submit">Отправить заказ</button>
+                </form>
+            </section>       
+        </main>
+        <footer>
+            <h3>Кофейня Travel's coffee</h3>
+            <p>Кофе со вкусом путешествий</p>
+            <p>Режим работы: ежедневно с 08:00 до 22:00</p>
+            <p>&copy; 2026 Travel's coffee. Все права защищены</p>
+            <a href="#">Вернуться наверх</a>
+        </footer>
+    </body>
+</html>

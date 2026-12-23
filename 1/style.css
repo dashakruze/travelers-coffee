@@ -1,0 +1,353 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8dcc8;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #795548;
+    display: flex;
+   justify-content: space-between; 
+   align-items: center;
+    padding: 10px 20px;
+}
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.menu-btn {
+    display: inline-block;
+    background-color: #c89b6d;
+    color: #2b1810;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 30px;
+    font-size: 18px;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+.menu-btn:hover {
+    background-color: #b58355;
+}
+.logo {
+    width: 300px;
+    height: auto;
+}
+.coffee-image {
+    width: 70%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    padding: 0px;
+    background-color: transparent;
+}
+h1 {
+    color: black;
+    text-align: center;
+    padding: 20px;
+}
+h2 {
+    color: black;
+    text-align: center;
+    padding: 20px;
+}
+p {
+    color: black;
+    text-align: left;
+    padding: 15px;
+}
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;  
+    margin: 20px 0;
+    width: 100%;
+}
+.filter-buttons a:hover {
+    background-color: #795548;
+    color: white;
+}
+.filter-buttons a {
+    background-color: #c89b6d;
+    color: #2b1810;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    flex-shrink: 0;
+    min-width: 120px;
+}
+.menu-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;  
+    padding: 20px;
+}
+.menu-nav a {
+    color: #795548;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.menu-nav a:hover {
+    text-decoration: underline;
+}
+.drinks-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.card {
+    width: 285px;
+    box-sizing: border-box;
+    background-color: #faf5ed;
+    border-radius: 15px;
+    padding: 20px;
+    border: 2px solid #c89b6d; 
+    display: flex;
+    flex-direction: column;  
+    transition: transform 0.3s, box-shadow 0.3s; 
+}
+#coffee .card h3 {
+    color: #795548;
+    text-align: center;
+    min-height: 60px;
+}
+#tea .card h3 {
+    color: #795548;
+    text-align: center;
+    min-height: 40px;
+}
+#desserts .card h3 {
+    color: #795548;
+    text-align: center;
+    min-height: 40px;
+}
+.image-wrapper {
+    position: relative;
+}
+.new-label {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #795548;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+.new {
+    border-color: #c89b6d;
+}
+.sale {
+    border-color: #ae2929;
+    background-color: #fff0e8;
+}
+.sale .new-label {
+    background-color: #ae2929;
+}
+.card p {
+    font-size: 16px;
+    min-height: 50px;
+    padding: 10px 5px;
+}
+.card h4 {
+    font-size: 18px;
+    color: #795548;
+    margin-bottom: 5px;
+}
+.card ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin-top: 5px;
+}
+.card li {
+    font-size: 15px;
+    color: #5d4037;
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+.card .price {
+    font-size: 18px;
+    color: #795548;
+    font-weight: bold;
+    margin-top: auto;
+    margin-bottom: 10px;
+}
+.card img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+.card .btn{
+    display: block;
+    background-color: #795548;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+    text-decoration: none;
+    margin-top: 0;
+}
+.card .btn:hover {
+    background-color: #c89b6d;
+}
+#coffee .price {
+    color: #556b2f;
+}
+.sale .price {
+    color: #ae2929;
+}
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #556b2f;
+    outline-offset: 4px;
+}
+#coffee,#tea,#desserts {
+    margin-bottom: 48px;
+}
+#coffee h2, #tea h2, #desserts h2 {
+    border-bottom: 2px solid #c89b6d;
+    padding-bottom: 10px;
+    margin-bottom: 16px;
+}
+.hit {
+    margin-bottom: 48px;
+}
+.hit-content {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    background-color: #faf5ed;
+    padding: 20px;
+    border-radius: 15px;
+}
+.hit-content img {
+    flex: 4;
+    min-width: 0;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.hit-text {
+    flex: 6;
+    min-width: 0;
+}
+.hit-text h3 {
+    color: #795548;
+}
+.hit-text .price {
+    color: #795548;
+    font-weight: bold;
+}
+.card:hover {
+    background-color: #f0e3d3;
+    border-color: #795548;
+}
+.price-table {
+    margin-bottom: 48px;
+    overflow-x: auto;
+}
+.price-table table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #faf5ed;
+}
+.price-table th {
+    background-color: #795548;
+    color: white;
+}
+.price-table th, .price-table td {
+    border: 1px solid #c89b6d;
+    padding: 15px;
+    text-align: center;
+}
+.price-table td {
+    color: #5d4037;
+}
+.price-table tr:hover td {
+    background-color: #f0e3d3;
+}
+.order-form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: #faf5ed;
+    border: 2px solid #c89b6d;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.order-form label {
+    color: #795548;
+    font-weight: bold;
+}
+.order-form input,
+.order-form select,
+.order-form textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #faf5ed;
+    color: #5d4037;
+    border: 1px solid #c89b6d;
+    font-size: 16px;
+}
+.order-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+.order-form button {
+    background-color: #795548;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.order-form button:hover {
+    background-color: #5d4037;
+}
+footer {
+    background-color: #795548;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}
+footer p {
+    color: white;
+    text-align: center;
+    padding: 5px;
+    margin: 0;
+}
+footer a {
+    color: #e8dcc8;
+    text-decoration: none;
+}
+footer a:hover {
+    text-decoration: underline;
+}
+@media (max-width: 1024px) {
+    .drinks-row {
+        flex-wrap: wrap;
+    }
+    .card {
+        width: 45%;
+    }
+}
+@media (max-width: 600px) {
+    .card {
+        width: 100%;
+    }
+    .drinks-row {
+        flex-direction: column;
+        align-items: center;
+    }
+}
